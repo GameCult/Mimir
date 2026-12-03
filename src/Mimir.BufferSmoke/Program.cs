@@ -8075,27 +8075,3 @@ public sealed record ComplexContourChannelModelEvaluationCase(
     double DeltaAbsolutePredictionErrorMicroseconds,
     double DeltaMeanAbsoluteErrorSamples,
     double DeltaMeanAbsolutePhaseErrorRadians);
-
-[CultDocument("gamecult.eve.provider_advertisement", "gamecult.eve.provider_advertisement.v1")]
-[MessagePackObject]
-public sealed record MimirMuninnStoreProviderAdvertisementCompatDocument;
-
-[CultDocument("muninn.command_boundary", "muninn.command_boundary.v1")]
-[MessagePackObject]
-public sealed record MimirMuninnStoreCommandBoundaryCompatDocument;
-
-[CultDocument("muninn.obs_stream_catalog", "muninn.obs_stream_catalog.v1")]
-[MessagePackObject]
-public sealed record MimirMuninnStoreObsStreamCatalogCompatDocument;
-
-[CultDocument("muninn.quest_access", "muninn.quest_access.v1")]
-[MessagePackObject]
-public sealed record MimirMuninnStoreQuestAccessCompatDocument;
-
-[CultDocument("muninn.telemetry_surface", "muninn.telemetry_surface.v1")]
-[MessagePackObject]
-public sealed record MimirMuninnStoreTelemetrySurfaceCompatDocument;
-
-[CultDocument("muninn.transport_profile", "muninn.transport_profile.v1")]
-[MessagePackObject]
-public sealed record MimirMuninnStoreTransportProfileCompatDocument;

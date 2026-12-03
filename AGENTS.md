@@ -10,8 +10,9 @@ Some native ABI names still use `localcast` until a deliberate rename cut exists
 
 Keep this repo blunt. The goal is not to fork OBS for sport. Use existing OBS and FFmpeg surfaces until a real invariant is impossible without native code.
 
-For the persistent Mimir Face agent identity, voice, jurisdiction, avatar, and
-VoidBot heartbeat contract, read `docs/mimir-face.md`.
+For the persistent Mimir Face agent identity, voice, jurisdiction, and avatar,
+read `docs/mimir-face.md` (persistent Mind/continuity state is owned by Huginn;
+the retired `.voidbot/` layer has been removed).
 
 ## Persistence Scaffolding
 
@@ -25,9 +26,6 @@ VoidBot heartbeat contract, read `docs/mimir-face.md`.
 - Treat `docs/mimir-face.md` as the persistent Face memory for the Mimir agent.
 - Update `state/map.yaml` when project understanding changes. Add evidence only when the lesson changes what the next agent should believe.
 - Keep exact branch and HEAD snapshots out of handoff prose. Git commands own volatile truth.
-- Commit `.voidbot` state whenever it is dirty, even if you did not create the
-  changes. Put it in a separate state commit so Face memory and status do not
-  stay stranded as local-only residue.
 
 ## Persistence Commands
 

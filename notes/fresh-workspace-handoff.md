@@ -1,6 +1,6 @@
 # Fresh Workspace Handoff
 
-This is the short re-entry packet for `E:\Projects\Mimir`.
+This is the short re-entry packet for `F:\Projects\Mimir`.
 
 Do not trust this file for exact branch, HEAD, or dirty state. Ask git.
 
@@ -19,8 +19,8 @@ Get-Content .\state\evidence.jsonl -Tail 8
 
 - Public brand/Face is Mimir.
 - Mimir's Face doctrine lives in [[docs/mimir-face|Mimir Face]].
-- VoidBot persona/state live under `.voidbot/voice/` and `.voidbot/state/`.
-  Commit `.voidbot` dirt in a separate state commit whenever it appears.
+- Persistent Face/Mind continuity is owned by Huginn (the retired `.voidbot/`
+  persona/state directory has been removed).
 - V1 still has FFmpeg/SRT/OBS bridge utilities for LAN compatibility ingest.
 - V1 now also has an explicit CultMesh media bridge for Raven program feeds:
   `src/Mimir.CultMeshMedia` sends rolling `mimir.cultmesh_media_frame`
@@ -102,14 +102,15 @@ Get-Content .\state\evidence.jsonl -Tail 8
   `/opt/gamecult/mimir-cultmesh-media/Mimir.CultMeshMedia`; senders and
   receivers target `cultmesh://asgard.yggdrasil.mimir/media/raven-primary-av`
   and let the CultMesh resolver choose the concrete RUDP route. Starfire writes
-  `raven-primary-av` to `udp://127.0.0.1:5200`. That is the
-  `Mimir.CultMeshMedia` body bridge, not the OBS plugin feed owner.
-- The actual Raven OBS/SRT feed owner is Odin's Muninn on Raven. Use
-  `scripts/start-raven-muninn-obs-feed.ps1` in this repo as the thin wrapper
-  over `E:\Projects\Odin\scripts\activate-muninn-raven-av-srt.ps1`, which
-  drives Raven's real `GameCult-Muninn-Activate` hidden task and
-  `muninn.exe activate` path. `scripts/start-raven-cultmesh-av-sender.ps1`
-  remains the separate CultMesh bridge/bootstrap lane.
+  `raven-primary-av` to `udp://127.0.0.1:5200` via `Mimir.CultMeshMedia`, with
+  `scripts/start-raven-cultmesh-av-sender.ps1` as the separate CultMesh
+  bridge/bootstrap lane.
+- The old Raven Muninn OBS/SRT/CultMesh A/V streaming feed and Mimir's
+  `mimir_obs_muninn_source.cpp` were deprecated and removed
+  (`kiko-body:ruling:strip-deprecated-streaming-pipe`; parked at
+  `parked/mimir-muninn-obs-source-2026-12-03` in Mimir and
+  `parked/muninn-media-streaming-2026-12-03` in Muninn). `F:\Projects\Muninn`
+  now owns only non-streaming sensors (`Move`, `Quest`, `HID`/`Sleipnir`).
 - Rebuild Eve dashboard only as a CultMesh/Odin surface publisher plus renderer
   lowering. Provider advertisement, retained state, command boundary, transport
   profile, and command documents must be typed CultMesh records; no TCP, HTTP,

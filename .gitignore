@@ -23,6 +23,3 @@ bin/
 obj/
 **/bin/
 **/obj/
-/.voidbot/birth/
-/.voidbot/logs/
-/.voidbot/**/*.lock

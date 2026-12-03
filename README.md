@@ -337,11 +337,9 @@ Get-Content .\notes\current-system-map.md
 Get-Content .\state\evidence.jsonl -Tail 12
 ```
 
-Mimir is also the repo Face: a persistent agent identity that uses the VoidBot
-layer for communication and heartbeats. Its birth memory, jurisdiction, voice,
-and heartbeat contract live in [docs/mimir-face.md](docs/mimir-face.md); its
-VoidBot-facing identity and typed Face state live under `.voidbot/voice/` and
-`.voidbot/state/`.
+Mimir is also the repo Face: a persistent agent identity whose continuity state is
+owned by Huginn. Its birth memory, jurisdiction, and voice live in
+[docs/mimir-face.md](docs/mimir-face.md).
 
 ## Building against CultLib
 
